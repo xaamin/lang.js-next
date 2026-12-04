@@ -1,0 +1,620 @@
+{
+  "locale": "en",
+  "fallback": "es",
+  "messages": {
+    "en": {
+      "messages": {
+        "welcome": "Welcome, :name",
+        "welcome_cases": "Welcome, :Name and :NAME",
+        "longest": ":amount and :amountTotal",
+        "nested": {
+          "title": "Your profile",
+          "errors": {
+            "required": "This field is required."
+          }
+        },
+        "apples": "one apple|:count apples",
+        "ranges": "{0} none|[1,19] some|[20,*] many",
+        "minutes": "{1} :value minute ago|[2,*] :value minutes ago",
+        "terms": "Read <link>the terms</link> before you continue",
+        "dotted.key": "a key with a dot",
+        "list": [
+          "first :x",
+          "second :x"
+        ],
+        "empty": ""
+      }
+    },
+    "es": {
+      "messages": {
+        "welcome": "Bienvenida, :name",
+        "only_es": "Solo en español",
+        "apples": "una manzana|:count manzanas"
+      }
+    },
+    "ru": {
+      "messages": {
+        "apples": "яблоко|яблока|яблок"
+      }
+    },
+    "ar": {
+      "messages": {
+        "apples": "a|b|c|d|e|f"
+      }
+    },
+    "pl": {
+      "messages": {
+        "apples": "jabłko|jabłka|jabłek"
+      }
+    },
+    "fr": {
+      "messages": {
+        "apples": "pomme|pommes"
+      }
+    },
+    "cs": {
+      "messages": {
+        "apples": "jablko|jablka|jablek"
+      }
+    }
+  },
+  "namespaced": {
+    "blog": {
+      "en": {
+        "posts": {
+          "published": "Published by :author"
+        }
+      }
+    }
+  },
+  "get": [
+    [
+      "messages.welcome",
+      {
+        "name": "dayle"
+      },
+      null
+    ],
+    [
+      "messages.welcome_cases",
+      {
+        "name": "dayle"
+      },
+      null
+    ],
+    [
+      "messages.longest",
+      {
+        "amount": "10",
+        "amountTotal": "99"
+      },
+      null
+    ],
+    [
+      "messages.nested.title",
+      {},
+      null
+    ],
+    [
+      "messages.nested.errors.required",
+      {},
+      null
+    ],
+    [
+      "messages.dotted.key",
+      {},
+      null
+    ],
+    [
+      "messages.only_es",
+      {},
+      null
+    ],
+    [
+      "messages.missing",
+      {
+        "x": "1"
+      },
+      null
+    ],
+    [
+      "other.missing",
+      {},
+      null
+    ],
+    [
+      "messages.welcome",
+      {
+        "name": "dayle"
+      },
+      "es"
+    ],
+    [
+      "messages.welcome",
+      {
+        "name": 5
+      },
+      null
+    ],
+    [
+      "messages.welcome",
+      {
+        "name": true
+      },
+      null
+    ],
+    [
+      "messages.welcome",
+      {
+        "name": null
+      },
+      null
+    ],
+    [
+      "blog::posts.published",
+      {
+        "author": "Taylor"
+      },
+      null
+    ],
+    [
+      "blog::posts.missing",
+      {},
+      null
+    ],
+    [
+      "messages.empty",
+      {},
+      null
+    ]
+  ],
+  "choice": [
+    [
+      "messages.apples",
+      1,
+      {},
+      null
+    ],
+    [
+      "messages.apples",
+      0,
+      {},
+      null
+    ],
+    [
+      "messages.apples",
+      5,
+      {},
+      null
+    ],
+    [
+      "messages.apples",
+      1.5,
+      {},
+      null
+    ],
+    [
+      "messages.apples",
+      -1,
+      {},
+      null
+    ],
+    [
+      "messages.ranges",
+      0,
+      {},
+      null
+    ],
+    [
+      "messages.ranges",
+      7,
+      {},
+      null
+    ],
+    [
+      "messages.ranges",
+      25,
+      {},
+      null
+    ],
+    [
+      "messages.minutes",
+      1,
+      {
+        "value": 1
+      },
+      null
+    ],
+    [
+      "messages.minutes",
+      5,
+      {
+        "value": 5
+      },
+      null
+    ],
+    [
+      "messages.apples",
+      3,
+      {
+        "count": "three"
+      },
+      null
+    ],
+    [
+      "messages.apples",
+      1,
+      {},
+      "es"
+    ],
+    [
+      "messages.apples",
+      2,
+      {},
+      "es"
+    ],
+    [
+      "messages.apples",
+      1,
+      {},
+      "ru"
+    ],
+    [
+      "messages.apples",
+      3,
+      {},
+      "ru"
+    ],
+    [
+      "messages.apples",
+      11,
+      {},
+      "ru"
+    ],
+    [
+      "messages.apples",
+      21,
+      {},
+      "ru"
+    ],
+    [
+      "messages.apples",
+      25,
+      {},
+      "ru"
+    ],
+    [
+      "messages.apples",
+      0,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      1,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      2,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      5,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      15,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      100,
+      {},
+      "ar"
+    ],
+    [
+      "messages.apples",
+      1,
+      {},
+      "pl"
+    ],
+    [
+      "messages.apples",
+      3,
+      {},
+      "pl"
+    ],
+    [
+      "messages.apples",
+      12,
+      {},
+      "pl"
+    ],
+    [
+      "messages.apples",
+      22,
+      {},
+      "pl"
+    ],
+    [
+      "messages.apples",
+      0,
+      {},
+      "fr"
+    ],
+    [
+      "messages.apples",
+      1,
+      {},
+      "fr"
+    ],
+    [
+      "messages.apples",
+      2,
+      {},
+      "fr"
+    ],
+    [
+      "messages.apples",
+      2,
+      {},
+      "cs"
+    ],
+    [
+      "messages.apples",
+      5,
+      {},
+      "cs"
+    ]
+  ],
+  "tag": [
+    "messages.terms",
+    "link"
+  ],
+  "lists": [
+    "messages.list",
+    {
+      "x": "y"
+    }
+  ],
+  "group": "messages.nested",
+  "plural": {
+    "locales": [
+      "az",
+      "af",
+      "am",
+      "be",
+      "cs",
+      "ga",
+      "lt",
+      "sl",
+      "mk",
+      "mt",
+      "lv",
+      "pl",
+      "cy",
+      "ro",
+      "ar"
+    ],
+    "numbers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      0.5,
+      1.5,
+      2.5,
+      4.5,
+      11.5,
+      -1,
+      -2,
+      -5,
+      -11,
+      -21
+    ]
+  }
+}
