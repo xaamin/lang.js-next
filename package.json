@@ -1,6 +1,6 @@
 {
   "name": "lang.js-next",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Laravel-compatible translations for JavaScript and TypeScript: same lang files format, placeholders, pluralization and fallback rules, with typed keys and a static facade.",
   "keywords": [
     "laravel",
