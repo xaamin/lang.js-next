@@ -4,7 +4,12 @@
       "preset": {
         "name": "angular"
       },
-      "infile": "CHANGELOG.md"
+      "infile": "CHANGELOG.md",
+      "context": {
+        "host": "https://github.com",
+        "owner": "xaamin",
+        "repository": "lang.js-next"
+      }
     }
   },
   "git": {
@@ -19,7 +24,10 @@
     "publish": false
   },
   "hooks": {
-    "before:init": ["npm test", "npm run build"],
+    "before:init": [
+      "npm test",
+      "npm run build"
+    ],
     "after:release": "echo Release v${version} complete."
   }
 }
